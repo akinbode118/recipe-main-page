@@ -1,0 +1,304 @@
+@import url("https://fonts.googleapis.com/css2?family=Young+Serif&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --Young-Serif: "Young Serif", serif;
+  --Outfit: "Outfit", sans-serif;
+  --White: hsl(0, 0%, 100%);
+  --Stone-100: hsl(30, 54%, 90%);
+  --Stone-150: hsl(30, 18%, 87%);
+  --Stone-600: hsl(30, 10%, 34%);
+  --Stone-900: hsl(24, 5%, 18%);
+  --Brown-800: hsl(14, 45%, 36%);
+  --Rose-800: hsl(332, 51%, 32%);
+  --Rose-50: hsl(330, 100%, 98%);
+}
+
+body {
+  font-family: var(--Young-Serif) var(--Outfit);
+  min-height: 100vh;
+  width: 100%;
+  background-color: var(--Stone-100);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px, 0;
+}
+
+main {
+  background-color: var(--White);
+  /* width: 50%; */
+  width: 50%;
+  border-radius: 10px;
+  padding: 25px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.image img {
+  width: 100%;
+  border-radius: 10px;
+}
+.simple-section h1 {
+  font-size: 38px;
+  font-weight: 500;
+  margin-top: 25px;
+  margin-bottom: 15px;
+  color: var(--Stone-900);
+  font-family: var(--Young-Serif);
+}
+.simple-section p {
+  color: var(--Stone-600);
+  line-height: 1.3;
+  font-size: 400;
+  margin-bottom: 30px;
+  font-family: var(--Outfit);
+}
+
+.pre-box {
+  background-color: var(--Rose-50);
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.pre-box h3 {
+  color: var(--Rose-800);
+  font-size: 24px;
+  margin-left: 20px;
+  font-family: var(--Outfit);
+}
+.pre-box ul {
+  margin-left: 40px;
+  line-height: 1.7;
+  font-family: var(--Outfit);
+}
+.pre-box ul li {
+  padding-left: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--Stone-600);
+}
+.pre-box ul li::marker {
+  font-size: 10px;
+}
+.pre-box ul li strong {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--Stone-900);
+}
+
+.ingredients h2 {
+  color: var(--Brown-800);
+  font-size: 24px;
+  font-weight: 400;
+  font-family: var(--Young-Serif);
+}
+.ingredients ul {
+  margin-left: 15px;
+  line-height: 1.7;
+  font-family: var(--Outfit);
+  margin-bottom: 20px;
+}
+.ingredients ul li {
+  padding-left: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--Stone-600);
+}
+.ingredients ul li::marker {
+  font-size: 10px;
+}
+.line {
+  width: 100%;
+  height: 1px;
+  background-color: var(--Stone-150);
+  margin-bottom: 30px;
+}
+
+.instructions h2 {
+  color: var(--Brown-800);
+  font-size: 24px;
+  font-weight: 400;
+  font-family: var(--Young-Serif);
+}
+.instructions ol {
+  margin-left: 15px;
+  line-height: 1.5;
+  font-family: var(--Outfit);
+  margin-bottom: 20px;
+}
+.instructions ol li {
+  padding-left: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--Stone-600);
+}
+.instructions ol li::marker {
+  font-size: 15px;
+  font-family: var(--Outfit);
+}
+.instructions ol li strong {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--Stone-900);
+}
+
+.nutrition h2 {
+  color: var(--Brown-800);
+  font-size: 24px;
+  font-weight: 400;
+  font-family: var(--Young-Serif);
+}
+.nutrition p {
+  /* padding-left: 12px; */
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--Stone-600);
+}
+.nutrition-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.nutrition-table td {
+  padding: 14px 0;
+  padding-left: 25px;
+  border-bottom: 1px solid var(--Stone-150);
+  font-size: 16px;
+  /* color: var(--Stone-600); */
+  font-family: var(--Outfit);
+}
+.nutrition-table tr:last-child td {
+  border-bottom: none;
+}
+.nutrition-table tr td:first-child {
+  color: var(--Stone-600);
+}
+
+.nutri-value {
+  font-weight: bold;
+  color: var(--Brown-800);
+  font-family: var(--Outfit);
+}
+
+/* Mobile screens  */
+
+@media screen and (max-width: 768px) {
+  main {
+    /* background-color: var(--White); */
+    padding: 20px;
+    width: 90%;
+  }
+  .simple-section h1 {
+    font-size: 30px;
+  }
+  p,
+  li,
+  td {
+    font-size: 15px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 576px) {
+  body {
+    padding: 0;
+    background-color:transparent;
+    margin: 0;
+  }
+  .image img {
+    width: 100%;
+    height: 50vh;
+    object-fit: cover;
+    border-radius: 0;
+  }
+
+  main {
+    padding: 0;
+    width: 100%;
+    border-radius: 0;
+    margin: 0;
+
+  }
+  .content{
+    /* width: 80%; */
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  h2 {
+    font-size: 14px;
+  }
+
+  h3{
+    font-size: 14px;
+  }
+
+  .pre-box {
+    padding: 15px;
+  }
+
+  table td {
+    padding: 10px 0;
+  }
+}
+
+/* mobile phones */
+@media (max-width: 425px) {
+  h1 {
+    font-size: 22px;
+    /* padding-right: 30px; */
+
+  }
+
+  h2 {
+    font-size: 16px;
+  }
+
+  body {
+    padding: 0;
+  }
+
+  main {
+    padding: 0;
+  }
+  h3{
+    font-size: 18px;
+  }
+  .ul {
+  line-height: 1.5;
+}
+.ul li {
+  font-size: 14px;
+  font-weight: 500;
+}
+.ul li::marker {
+  font-size: 8px;
+}
+.pre-box ul li strong {
+  font-size: 16px;
+  font-weight: 600;
+}
+.ol li{
+  font-size: 8px;
+}
+.instructions ol li strong {
+  font-size: 16px;
+  font-weight: 600;
+}
+}
+
+
+
+
